@@ -31,7 +31,7 @@ public class MainActivity extends AppCompatActivity {
         rvCuaca.setLayoutManager(new LinearLayoutManager(this));
 
         // Ganti dengan kode wilayah adm4 sesuai daerah Anda
-        ambilDataCuaca("35.78.03.1001");
+        ambilDataCuaca("35.78.03.1003");
     }
 
     private void ambilDataCuaca(String kodeAdm4) {
